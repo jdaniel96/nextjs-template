@@ -1,0 +1,18 @@
+root = true
+
+[*]
+charset = utf-8
+indent_style = space
+indent_size = 2
+tab_width = 2
+end_of_line = lf
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# Enforce single quotes in supported editors (aligns with Prettier and ESLint)
+[*.{js,jsx,ts,tsx,json,yml,yaml,css,scss,html}]
+quote_type = single
+
+# Markdown files can have trailing whitespace for manual line breaks
+[*.md]
+trim_trailing_whitespace = false
