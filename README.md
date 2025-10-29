@@ -1,6 +1,6 @@
 # Next.js Template - [![Use this template](https://img.shields.io/badge/GitHub-Use%20this%20template-blue?logo=github)](https://github.com/jdaniel96/nextjs-template/generate)
 
-A reusable **Next.js 16** starter template built with **React 19**, **TypeScript**, **Tailwind CSS 4** and **Shadcn UI**, featuring a pre-configured setup for **ESLint**, **Prettier**, **Husky**, and **Commitlint**.
+A reusable **Next.js 16** starter template built with **React 19**, **TypeScript**, **Tailwind CSS 4** and **Shadcn UI**, featuring a pre-configured setup for **ESLint**, **Prettier**, **Husky** and **Commitlint**.
 
 This template provides a solid foundation for scalable, maintainable, and consistent web applications — saving setup time for future projects.
 
@@ -19,7 +19,7 @@ This template provides a solid foundation for scalable, maintainable, and consis
 
 ### 1️⃣ Use this template
 
-Click **“Use this template → Create a new repository”** on GitHub  
+Click **[![Use this template](https://img.shields.io/badge/GitHub-Use%20this%20template-blue?logo=github)](https://github.com/jdaniel96/nextjs-template/generate) → Create a new repository** on GitHub  
 or clone it manually:
 
 ```bash
